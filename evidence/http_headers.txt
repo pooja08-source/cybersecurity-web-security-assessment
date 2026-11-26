@@ -1,0 +1,11 @@
+HTTP SECURITY HEADER ASSESSMENT
+Target: http://localhost:3000
+Date: 2026-11-26 09:30:28
+HTTP Status: 200
+
+[MISSING] Content-Security-Policy: Not returned
+[PRESENT] X-Frame-Options: SAMEORIGIN
+[PRESENT] X-Content-Type-Options: nosniff
+[MISSING] Strict-Transport-Security: Not returned
+[MISSING] Referrer-Policy: Not returned
+[MISSING] Permissions-Policy: Not returned
